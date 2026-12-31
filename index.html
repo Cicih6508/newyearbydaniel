@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy New Year, Audinda 💛</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <!-- 1. LOGIN -->
+  <section id="lock" class="screen">
+    <div class="lock-wrap">
+      <img class="lock-dino" id="lockDino" src="assets/img/grumpy.webp" alt="Grumpy Nailong">
+      <div class="lock-card">
+        <h1>Wait… who's there?</h1>
+        <p id="pinMsg" role="status">Enter our secret PIN first 💛</p>
+        <div class="dots" id="dots"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="keypad" id="keypad">
+          <button>1</button><button>2</button><button>3</button>
+          <button>4</button><button>5</button><button>6</button>
+          <button>7</button><button>8</button><button>9</button>
+          <span></span><button>0</button><button data-del aria-label="Delete">⌫</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LOADING -->
+  <section id="loading" class="screen" hidden>
+    <div class="track">
+      <div class="walker"><img src="assets/img/wave.webp" alt="Nailong walking"></div>
+      <div class="road"></div>
+      <div class="bar"><span id="barFill"></span></div>
+    </div>
+    <p id="loadText">Nailong is walking to your heart…</p>
+  </section>
+
+  <!-- 3. OPENING -->
+  <section id="opening" hidden>
+    <div class="rays"></div>
+    <div class="open-text">
+      <p class="small">A little surprise for</p>
+      <h2 id="openName"></h2>
+      <p class="year-line">Happy New Year 2027 ✨</p>
+    </div>
+    <img class="open-rose" src="assets/img/rose.webp" alt="Nailong holding a rose">
+    <img class="open-side left" src="assets/img/wave.webp" alt="">
+    <img class="open-side right" src="assets/img/kungfu.webp" alt="">
+    <img class="open-crowd" src="assets/img/crowd.webp" alt="">
+    <button class="skip" id="skipBtn">Tap to open 💌</button>
+    <div class="curtain left"></div>
+    <div class="curtain right"></div>
+  </section>
+
+  <!-- 4. HOME -->
+  <main id="home" hidden>
+    <div class="scrollbar" aria-hidden="true"><span id="scrollFill"></span></div>
+    <div class="badge"><b>EL ♥ DIN</b><small>SINCE 13.04.26</small></div>
+
+    <header id="main" class="top">
+      <div class="pill-title"><span>💛</span> Only for my love</div>
+      <nav class="menu">
+        <a href="#main" class="active">Main</a><a href="#story">Story</a><a href="#hope">Hope</a><a href="#gift">Gift</a>
+      </nav>
+      <div class="parade" aria-hidden="true"><div><img src="assets/img/crowd.webp" alt=""><img src="assets/img/crowd.webp" alt=""></div></div>
+    </header>
+
+    <section class="hero" data-anim="up">
+      <div class="hero-card">
+        <p class="hello">Welcome,</p>
+        <h2>Audinda<br>Nurul Istiqlal</h2>
+        <span class="chip">My beautiful girlfriend</span>
+      </div>
+      <div class="banner">Hi lovee! ✦</div>
+      <img class="hero-dino" src="assets/img/wave.webp" alt="Nailong waving">
+    </section>
+
+    <section class="year-card" data-anim="pop" id="yearCard">
+      <p>A new year is coming…</p>
+      <div class="year" aria-label="2026 turns into 2027">
+        <span>2</span><span>0</span><span>2</span>
+        <span class="roll"><span class="reel"><em>6</em><em>7</em></span></span>
+      </div>
+      <p>…and you are still the one I love.</p>
+      <div class="countdown" id="countdown"></div>
+    </section>
+
+    <section class="story" id="story" data-anim="left">
+      <div class="initial"><span>H</span><div>appy New<br>Year, My Love</div></div>
+      <p>This is our first New Year together. Thank you for making 2026 so much more beautiful. Here's to more memories, more laughter, and many more years side by side.</p>
+      <div class="stats">
+        <div><b id="days">0</b><small>days with you</small></div>
+        <div><b>13/04</b><small>my favorite day</small></div>
+        <div><b>∞</b><small>love for you</small></div>
+      </div>
+    </section>
+
+    <section class="quote-card" data-anim="right">
+      <div class="quote-head">
+        <div class="pill-yellow">You must know!</div>
+        <button class="love" id="loveBtn" aria-label="Send love">♥</button>
+      </div>
+      <blockquote>“My wish is simple. I want us to stay together, understand each other, and be a home for one another. May everything we fight for lead us, in the end, to the same place.”<cite>— Me, your number one fan</cite></blockquote>
+      <img class="quote-dino" src="assets/img/kungfu.webp" alt="">
+    </section>
+
+    <section id="hope" class="wishes">
+      <h3 data-anim="up">Our hopes for 2027</h3>
+      <article data-anim="left"><img src="assets/img/wave.webp" alt="">
+        <div><h4>See each other more</h4><p>So I can wave at you in person, not just through a text.</p></div></article>
+      <article data-anim="right"><img src="assets/img/grumpy.webp" alt="">
+        <div><h4>Don't stay mad for long</h4><p>It's okay to be upset, as long as you tell me about it after, okeii?</p></div></article>
+      <article data-anim="left"><img src="assets/img/kungfu.webp" alt="">
+        <div><h4>Take care of each other</h4><p>Hi-yah! Whatever comes our way, we'll face it together.</p></div></article>
+    </section>
+
+    <section id="gift" class="ending" data-anim="pop">
+      <h3>One flower for you 🌹</h3>
+      <img class="gift-dino" src="assets/img/rose.webp" alt="Nailong holding a rose">
+      <p>Happy New Year 2027, <b>Audinda</b>. May this year bring you health, happiness, and every dream a little closer. And may we always be together.</p>
+      <button class="cta" id="flowerBtn">Accept the flower</button>
+      <p class="reply" id="reply" role="status"></p>
+    </section>
+
+    <div class="stroll" aria-hidden="true"><img src="assets/img/wave.webp" alt=""></div>
+    <footer>Made with 💛, especially for you.</footer>
+  </main>
+
+  <div class="taskbar" id="taskbar" hidden>
+    <div class="crowd-stack" aria-hidden="true">
+      <div class="row back"><div></div></div>
+      <img class="peek-rose" src="assets/img/rose.webp" alt="">
+      <div class="row front"><div></div></div>
+    </div>
+    <nav class="dock"><a href="#main">🏠<span>Main</span></a><a href="#story">📖<span>Story</span></a><a href="#hope">✨<span>Hope</span></a><a href="#gift">🌹<span>Gift</span></a></nav>
+  </div>
+
+  <!-- MUSIC -->
+  <div class="music" id="music" hidden>
+    <div class="music-panel" id="musicPanel" hidden>
+      <b>Our song 🎶</b>
+      <small id="songName">Default melody</small>
+      <button id="playBtn">Pause</button>
+      <label class="file">Choose another song<input type="file" id="songFile" accept="audio/*"></label>
+      <button id="resetSong">Use default song</button>
+    </div>
+    <button class="disc" id="disc" aria-label="Music settings">🎵</button>
+  </div>
+  <audio id="audio" src="assets/music/song.mp3" loop preload="auto"></audio>
+
+  <div id="bloom" hidden role="dialog" aria-label="A bouquet for you">
+    <div id="flowers" aria-hidden="true"></div>
+    <div id="petals" aria-hidden="true"></div>
+    <div class="bloom-card">
+      <img src="assets/img/rose.webp" alt="Nailong giving you a rose">
+      <h3>All these flowers are for you 💐</h3>
+      <p>I love you, Audinda.</p>
+      <button class="cta" id="closeBloom">Keep them forever</button>
+    </div>
+  </div>
+
+  <div id="sparkles" aria-hidden="true"></div>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div id="fx" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
